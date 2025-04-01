@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CheckDataminerServicesCache", "CheckDataminerServicesCache\CheckDataminerServicesCache.csproj", "{F81A23A3-F020-41F1-ADEB-B166A289AC77}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Internal", "Internal", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Code Analysis", "Code Analysis", "{2E699935-7CB7-4719-AF08-74E82F79D32F}"
+	ProjectSection(SolutionItems) = preProject
+		Internal\Code Analysis\qaction-debug.ruleset = Internal\Code Analysis\qaction-debug.ruleset
+		Internal\Code Analysis\qaction-release.ruleset = Internal\Code Analysis\qaction-release.ruleset
+		Internal\Code Analysis\stylecop.json = Internal\Code Analysis\stylecop.json
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F81A23A3-F020-41F1-ADEB-B166A289AC77}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F81A23A3-F020-41F1-ADEB-B166A289AC77}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F81A23A3-F020-41F1-ADEB-B166A289AC77}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F81A23A3-F020-41F1-ADEB-B166A289AC77}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{2E699935-7CB7-4719-AF08-74E82F79D32F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {2BCB9413-3966-4B94-9C34-874D74DC0B09}
+	EndGlobalSection
+EndGlobal
