@@ -33,7 +33,7 @@ namespace CheckDataminerServicesCache
             {
                 throw;
             }
-            catch (InteractiveUserDetachedException)
+            catch (InteractiveUserDetachedException) 
             {
                 throw;
             }
